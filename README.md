@@ -76,3 +76,4 @@ npm run preview        # serve the dist folder locally
 ```
 
 Deploy to Netlify/Vercel by pointing to `npm run build` + `dist/`.
+# frontend-portfolio
